@@ -1,0 +1,33 @@
+4 load 7.32
+4 0 1.209 6.3 3260 Can we meet on Wednesday at 5 PM? Sorry, I meant to say Wednesday at 5 PM.
+4 0 1.253 6.22 3260 Can we meet on Wednesday at 5 PM? Sorry, I meant to say Wednesday at 5 PM.
+4 1 0.787 6.17 3260 Please send the updated report to Priya by Friday.
+4 2 0.697 6.27 3260 Do not delete the backup until I confirm.
+4 3 2.953 6.23 3272 I reviewed the draft this morning and think we should keep the first section but move the budget to the end. Please ask Priya to send the revised version by Friday, 4 PM. Do not share it with the client until I approve it. Sorry, it was Friday, not Thursday.
+4 1 0.798 6.18 3272 Please send the updated report to Priya by Friday.
+4 2 0.705 6.17 3272 Do not delete the backup until I confirm.
+4 0 1.256 6.18 3272 Can we meet on Wednesday at 5 PM? Sorry, I meant to say Wednesday at 5 PM.
+4 3 2.934 6.23 3272 I reviewed the draft this morning and think we should keep the first section but move the budget to the end. Please ask Priya to send the revised version by Friday, 4 PM. Do not share it with the client until I approve it. Sorry, it was Friday, not Thursday.
+idle 0.4765625 3271
+8 load 1.01
+8 0 1.047 12.43 3260 Can we meet on Wednesday at 5 PM? Sorry, I meant to say Wednesday at 5 PM.
+8 0 1.042 12.53 3260 Can we meet on Wednesday at 5 PM? Sorry, I meant to say Wednesday at 5 PM.
+8 1 0.622 12.45 3260 Please send the updated report to Priya by Friday.
+8 2 0.541 12.23 3260 Do not delete the backup until I confirm.
+8 3 2.604 12.47 3272 I reviewed the draft this morning and think we should keep the first section but move the budget to the end. Please ask Priya to send the revised version by Friday, 4 PM. Do not share it with the client until I approve it. Sorry, it was Friday, not Thursday.
+8 1 0.626 12.45 3272 Please send the updated report to Priya by Friday.
+8 2 0.543 12.54 3272 Do not delete the backup until I confirm.
+8 0 1.054 12.39 3272 Can we meet on Wednesday at 5 PM? Sorry, I meant to say Wednesday at 5 PM.
+8 3 2.594 12.46 3272 I reviewed the draft this morning and think we should keep the first section but move the budget to the end. Please ask Priya to send the revised version by Friday, 4 PM. Do not share it with the client until I approve it. Sorry, it was Friday, not Thursday.
+idle 1.1109375 3271
+16 load 0.99
+16 0 0.643 24.78 3261 Can we meet on Wednesday at 5 PM? Sorry, I meant to say Wednesday at 5 PM.
+16 0 0.64 24.9 3261 Can we meet on Wednesday at 5 PM? Sorry, I meant to say Wednesday at 5 PM.
+16 1 0.379 24.63 3261 Please send the updated report to Priya by Friday.
+16 2 0.331 25.91 3261 Do not delete the backup until I confirm.
+16 3 1.559 24.75 3272 I reviewed the draft this morning and think we should keep the first section but move the budget to the end. Please ask Priya to send the revised version by Friday, 4 PM. Do not share it with the client until I approve it. Sorry, it was Friday, not Thursday.
+16 1 0.388 25.02 3272 Please send the updated report to Priya by Friday.
+16 2 0.332 24.64 3272 Do not delete the backup until I confirm.
+16 0 0.636 24.93 3272 Can we meet on Wednesday at 5 PM? Sorry, I meant to say Wednesday at 5 PM.
+16 3 1.559 25.03 3272 I reviewed the draft this morning and think we should keep the first section but move the budget to the end. Please ask Priya to send the revised version by Friday, 4 PM. Do not share it with the client until I approve it. Sorry, it was Friday, not Thursday.
+idle 2.3796875 3272

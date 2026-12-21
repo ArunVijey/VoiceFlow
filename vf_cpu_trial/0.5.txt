@@ -1,0 +1,32 @@
+8 load 0.52
+0.5 0 0.226 11.12 505 'Can we meet on Tuesday sorry Wednesday at five pm?'
+0.5 1 0.212 12.8 505 'Send the updated report to Priya by Friday.'
+0.5 2 0.213 12.49 505 'Do not delete the backup until I confirm.'
+0.5 3 0.597 12.52 509 'I reviewed the draft this morning and I think we should keep the first section but move the budget to the end. Please ask Priya to send the revised version by Thursday at four pm and do not share it with the client until I approve it.'
+0.5 4 0.183 11.87 509 'Book three tickets to Delhi.'
+0.5 5 0.188 12.98 509 'Call Riya after lunch.'
+0.5 6 0.187 12.03 509 'The price is fifteen dollars.'
+0.5 7 0.177 12.41 509 'Send it at ten thirty.'
+0.5 8 0.19 12.18 509 'I think we should wait.'
+0.5 9 0.193 12.03 509 'We need to restart the server.'
+0.5 10 0.182 12.6 509 'Yes, it is working.'
+0.5 11 0.159 12.14 509 "You're welcome!"
+0.5 12 0.257 12.74 509 "I like the first one but I don't like the second."
+0.5 13 0.196 11.81 509 "Don't send the invoice yet."
+0.5 14 0.172 12.32 509 'Never share my password.'
+0.5 15 1.039 12.57 510 'GPU memory works by storing data and instructions in a large, organized array of memory cells. The GPU uses a technique called "cache" to store frequently accessed data and instructions. When a GPU needs to access data or instructions, it first checks the cache to see if the data or instruction is already in memory. If it is, the GPU can retrieve it directly from memory without having to fetch it from disk. If the data or instruction is not in the cache, the GPU fetches it from disk and stores it in the cache for future use.'
+0.5 16 0.262 12.2 510 'Paris is the capital of France.'
+0.5 17 0.204 12.59 510 'Hello!'
+0.5 18 0.557 12.18 510 'Moonlight glistens bright,\nWhispers secrets in the night.\nSilent stars twinkle,\nIn the dark, they shine.\nMoonlight glistens bright,\nWhispers secrets in the night.'
+0.5 19 0.277 12.59 510 'Open the settings, then turn off Bluetooth.'
+0.5 20 0.286 12.2 510 'Check VoiceFlow and PySide6 on GitHub.'
+0.5 21 0.323 12.55 510 'Use Python 3.13 and CUDA 12.8.'
+0.5 22 0.3 12.19 510 'The code is 00427.'
+0.5 23 0.268 12.29 510 'Email Alex@example.com before noon.'
+0.5 24 0.321 12.56 510 'The total is $42.75 including tax.'
+0.5 25 0.296 12.46 510 "I can't attend today, can we reschedule?"
+0.5 26 0.28 12.45 510 "I'm sorry, I missed your call."
+0.5 27 0.243 12.04 510 "I didn't say cancel it."
+0.5 28 0.399 12.65 511 'The release looks good, please run the tests again, and if they pass, send me the results before deploying anything.'
+0.5 29 0.454 12.42 511 'We agreed to keep the original design because the new version was harder to read. Please leave the colors alone and only change the font size.'
+idle 1.1109375 510

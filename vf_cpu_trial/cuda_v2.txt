@@ -1,0 +1,32 @@
+8 load 0.77
+1.5 0 0.138 1.42 1349 'Can we meet on Wednesday at five pm?'
+1.5 1 0.088 1.1 1351 'Please send the updated report to Priya by Friday.'
+1.5 2 0.089 1.09 1351 'Do not delete the backup until I confirm.'
+1.5 3 0.199 1.47 1352 'I reviewed the draft this morning and I think we should keep the first section but move the budget to the end. Please ask Priya to send the revised version by Thursday, sorry Friday at four pm, and do not share it with the client until I approve it.'
+1.5 4 0.076 1.29 1352 'Book three tickets to Delhi.'
+1.5 5 0.087 1.12 1352 'Call Ravi, Riya after lunch.'
+1.5 6 0.07 1.39 1352 'The price is fifteen dollars.'
+1.5 7 0.078 1.25 1352 'Send it at ten thirty.'
+1.5 8 0.078 1.24 1352 'I think we should wait.'
+1.5 9 0.081 1.21 1352 'We need to restart the server.'
+1.5 10 0.068 1.07 1352 'Is this working?'
+1.5 11 0.066 1.12 1352 'Thank you very much.'
+1.5 12 0.077 1.58 1353 "I like the first one, but I don't like the second."
+1.5 13 0.085 1.15 1353 "Don't send the invoice yet."
+1.5 14 0.072 1.01 1353 'Never share my password.'
+1.5 15 0.086 1.13 1353 'Can you explain how GPU memory works?'
+1.5 16 0.076 1.28 1353 'What is the capital of France?'
+1.5 17 0.064 1.14 1353 'Hello.'
+1.5 18 0.08 1.23 1353 'Write a short poem about the moon.'
+1.5 19 0.079 1.24 1353 'Open the settings and turn off Bluetooth.'
+1.5 20 0.085 1.44 1353 'Please check VoiceFlow and PySide6 on GitHub.'
+1.5 21 0.105 1.16 1353 'Use Python 3.13 and CUDA 12.8.'
+1.5 22 0.068 1.8 1353 'The code is 00427.'
+1.5 23 0.084 1.17 1353 'Email Alex@example.com before noon.'
+1.5 24 0.09 1.36 1353 'The total is $42.75 including tax.'
+1.5 25 0.092 1.33 1353 "I can't attend today. Can we reschedule?"
+1.5 26 0.085 1.15 1353 "I'm sorry I missed your call."
+1.5 27 0.081 1.2 1353 "No, I didn't say cancel it."
+1.5 28 0.118 1.45 1353 'The release looks good. Please run the tests again and if they pass, send me the results before you deploy anything.'
+1.5 29 0.134 1.28 1354 'We agreed to keep the original design because the new version was harder to read. Please leave the colours alone and only change the font size.'
+idle 0.0078125 1353

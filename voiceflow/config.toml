@@ -1,0 +1,12 @@
+# VoiceFlow configuration
+hotkey = "ctrl+windows"      # hold to talk (or a single key such as "right ctrl")
+model = "large-v3-turbo"     # any faster-whisper model name or local path
+device = "cuda"              # "cuda" or "cpu" (falls back to cpu automatically if CUDA fails)
+compute_type = "float16"     # cpu fallback always uses "int8"
+language = "en"          # "auto" or e.g. "en", "de"
+initial_prompt = ""          # vocabulary hint, e.g. "Kubernetes, PyTorch, Ray"
+beep = true                  # soft beep at start/stop
+min_duration = 0.3           # ignore clips shorter than this (seconds)
+cleanup = true               # local Qwen cleanup at startup
+overlay = true               # floating pill with live audio bars while you talk
+

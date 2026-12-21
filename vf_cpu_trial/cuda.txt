@@ -1,0 +1,32 @@
+8 load 17.03
+1.5 0 18.656 1.56 1360 'Can we meet on Tuesday? Sorry, Wednesday at five pm.'
+1.5 1 0.055 1.34 1362 'Please send the updated report to Priya by Friday.'
+1.5 2 0.055 0.89 1363 'Do not delete the backup until I confirm.'
+1.5 3 0.17 1.29 1363 'I reviewed the draft this morning and think we should keep the first section. Move the budget to the end. Please ask Priya to send the revised version by Thursday. Sorry, Friday at four pm. Do not share it with the client until I approve it.'
+1.5 4 0.04 1.21 1363 'Book three tickets to Delhi.'
+1.5 5 0.044 1.11 1363 'Call Riya after lunch.'
+1.5 6 0.044 1.1 1363 'The price is fifteen dollars.'
+1.5 7 0.056 1.32 1363 'Send it at nine. Make that ten thirty.'
+1.5 8 0.05 0.97 1364 'I think we should wait.'
+1.5 9 0.049 1.0 1364 'We need to restart the server.'
+1.5 10 0.043 1.12 1364 'Yes, this is working.'
+1.5 11 0.043 1.13 1364 'Thank you very much.'
+1.5 12 0.064 1.14 1364 "I like the first one but I don't like the second."
+1.5 13 0.047 1.03 1364 "Don't send the invoice yet."
+1.5 14 0.041 1.2 1364 'Never share my password.'
+1.5 15 0.253 1.45 1364 'GPU memory, also known as GPU memory or GPU memory, is the memory used by graphics processing units (GPUs) to store data and instructions for rendering graphics and performing other graphics-related tasks. GPUs are designed to handle large amounts of data and perform complex calculations quickly, making them ideal for tasks such as rendering 3D graphics, video processing, and image editing. The GPU memory is typically separate from the CPU memory and is optimized for graphics processing.'
+1.5 16 0.031 0.79 1364 'Paris'
+1.5 17 0.033 0.73 1364 'Hello!'
+1.5 18 0.08 1.53 1364 'The moon so bright,  \nGuiding us through the night,  \nA symbol of hope,  \nIn the darkness, we find.'
+1.5 19 0.058 0.85 1364 'Open the settings and turn off Bluetooth.'
+1.5 20 0.056 1.32 1364 'Please check VoiceFlow and PySide6 on GitHub.'
+1.5 21 0.072 1.36 1364 'Use Python 3.13 and CUDA 12.8.'
+1.5 22 0.05 1.48 1365 'The code is 00427.'
+1.5 23 0.055 0.89 1365 'Email Alex@example.com before noon.'
+1.5 24 0.057 1.29 1365 'The total is $42.75 including tax.'
+1.5 25 0.06 0.81 1365 "I can't attend today. Can we reschedule?"
+1.5 26 0.058 1.26 1365 "I'm sorry, I missed your call."
+1.5 27 0.059 1.24 1365 "No, I didn't say cancel it."
+1.5 28 0.084 1.45 1365 'The release looks good. Please run the tests again. If they pass, send me the results before deploying anything.'
+1.5 29 0.112 1.31 1365 'We agreed to keep the original design because the new version was harder to read. Please leave the colors alone and only change the font size.'
+idle 0.0078125 1365

@@ -1,0 +1,15 @@
+# Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local runtime state and personal dictation log
+voiceflow/voiceflow.log
+*.pid
+
+# Large model weights and prebuilt CUDA GPU binaries
+vf_cpu_trial/*.gguf
+vf_cpu_trial/gpu/
+vf_cpu_trial/gpu.zip
+vf_cpu_trial/runner/

@@ -1,0 +1,32 @@
+8 load 1.11
+model 0 0.972 12.51 3276 'Can we meet on Wednesday at five pm?'
+model 1 1.066 12.39 3276 'Please send the updated report to Priya by Friday.'
+model 2 0.979 12.5 3277 'Do not delete the backup until I confirm.'
+model 3 2.758 12.43 3283 'I reviewed the draft this morning and I think we should keep the first section but move the budget to the end. Please ask Priya to send the revised version by Thursday, not Friday at four pm, and do not share it with the client until I approve it.'
+model 4 0.862 12.44 3283 'Book three tickets to Delhi.'
+model 5 0.896 12.57 3283 'Call Riya after lunch.'
+model 6 0.926 12.39 3283 'The price is fifteen dollars actually.'
+model 7 0.898 12.4 3283 'Send it at ten thirty.'
+model 8 0.872 12.48 3284 'I think we should wait.'
+model 9 0.876 12.4 3284 'We need to restart the server.'
+model 10 1.274 12.49 3284 "I see you're asking if something is working. Could you please clarify what you mean?"
+model 11 0.784 12.43 3284 'Thank you very much.'
+model 12 1.141 12.37 3284 "I like the first one but don't like the second."
+model 13 0.924 12.39 3284 'Do not send the invoice yet.'
+model 14 0.814 12.39 3284 'Never share my password.'
+model 15 4.303 12.5 3284 'Certainly. Understanding how GPU memory works is crucial for optimizing performance in graphics processing and other computational tasks. GPU memory, also known as video memory or graphics memory, is designed to handle the high volume of data and parallel processing tasks that GPUs are optimized for.\n\nGPU memory is typically divided into two main types: global memory and local memory. Global memory is shared among all threads in a GPU, and it is used for data that is accessed by multiple threads. Local memory, on the other hand, is private to each thread and is used for data that'
+model 16 0.9 12.31 3284 'The capital of France is Paris.'
+model 17 0.61 12.41 3284 'Hello.'
+model 18 3.857 12.25 3285 "Upon the velvet sky, the moon doth shine,\nA silent sentinel, in silver guise.\nIts light, a gentle whisper, through the night,\nGuiding wanderers, in dreams and flight.\n\nIn lunar cradles, stars do dance and play,\nWhile shadows dance, upon the earth's embrace.\nA timeless tale, etched in the moon's embrace,\nA beacon's light, through eons, never fades."
+model 19 0.67 12.39 3285 'Open settings and turn off Bluetooth.'
+model 20 0.835 12.48 3285 'Please check VoiceFlow and PySide6 on GitHub.'
+model 21 1.013 12.36 3285 'Use Python 3.13 and CUDA 12.8.'
+model 22 0.799 12.47 3285 'The code is 00427.'
+model 23 0.681 12.44 3285 'Email Alex@example.com before noon.'
+model 24 0.89 12.46 3285 'The total is $42.75 including tax.'
+model 25 0.822 12.48 3285 'I cannot attend today. Can we reschedule?'
+model 26 0.772 12.33 3285 "I'm sorry, I missed your call."
+model 27 0.766 12.45 3285 "No, I didn't say cancel it."
+model 28 1.405 12.41 3285 'The release looks good. Please run the tests again. If they pass, send me the results before you deploy anything.'
+model 29 1.58 12.38 3285 'We agreed to keep the original design because the new version was harder to read. Please leave the colours alone and only change the font size.'
+idle 1.0984375 3285

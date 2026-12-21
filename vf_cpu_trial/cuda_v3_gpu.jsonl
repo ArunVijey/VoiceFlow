@@ -1,0 +1,9 @@
+{"ts": "2026-12-21T07:41:02.8746615Z", "runner_vram_mib": 1517.55, "gpu_util_pct": 0, "mem_util_pct": 0, "gpu_mem_used_mib": 5897, "gpu_mem_free_mib": 10099}
+{"ts": "2026-12-21T07:41:05.1069773Z", "runner_vram_mib": 1553.55, "gpu_util_pct": 66, "mem_util_pct": 30, "gpu_mem_used_mib": 5933, "gpu_mem_free_mib": 10063}
+{"ts": "2026-12-21T07:41:07.1764268Z", "runner_vram_mib": 1553.55, "gpu_util_pct": 68, "mem_util_pct": 33, "gpu_mem_used_mib": 5797, "gpu_mem_free_mib": 10199}
+{"ts": "2026-12-21T07:41:09.2461797Z", "runner_vram_mib": 1553.55, "gpu_util_pct": 77, "mem_util_pct": 51, "gpu_mem_used_mib": 5795, "gpu_mem_free_mib": 10201}
+{"ts": "2026-12-21T07:41:11.2937743Z", "runner_vram_mib": 1553.55, "gpu_util_pct": 0, "mem_util_pct": 0, "gpu_mem_used_mib": 5859, "gpu_mem_free_mib": 10137}
+{"ts": "2026-12-21T07:41:13.3543121Z", "runner_vram_mib": 1553.55, "gpu_util_pct": 1, "mem_util_pct": 0, "gpu_mem_used_mib": 5744, "gpu_mem_free_mib": 10252}
+{"ts": "2026-12-21T07:41:15.4239810Z", "runner_vram_mib": 1553.55, "gpu_util_pct": 3, "mem_util_pct": 1, "gpu_mem_used_mib": 5844, "gpu_mem_free_mib": 10152}
+{"ts": "2026-12-21T07:41:17.4775788Z", "runner_vram_mib": 1553.55, "gpu_util_pct": 0, "mem_util_pct": 4, "gpu_mem_used_mib": 5798, "gpu_mem_free_mib": 10198}
+{"ts": "2026-12-21T07:41:19.5315965Z", "runner_vram_mib": 1553.55, "gpu_util_pct": 0, "mem_util_pct": 0, "gpu_mem_used_mib": 5795, "gpu_mem_free_mib": 10201}
