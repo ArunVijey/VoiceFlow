@@ -7,13 +7,13 @@ main thread. Other threads call OverlayWidget.set_state(), which just emits a (q
 import math
 import time
 
-N_BARS = 10
-PILL_W, PILL_H = 120, 36
+N_BARS = 12
+PILL_W, PILL_H = 160, 48
 BOTTOM_MARGIN = 60          # px between pill and the bottom of the work area (above the taskbar)
 FADE_SECONDS = 0.15
 HOLD_SECONDS = 0.55         # how long the dimmed "error / empty" state stays before fading out
-BAR_W, BAR_GAP = 4.0, 5.0
-MIN_H, MAX_H = 4.0, 24.0
+BAR_W, BAR_GAP = 5.0, 6.0
+MIN_H, MAX_H = 5.0, 32.0
 
 # model states
 HIDDEN, RECORDING, TRANSCRIBING, DIM = "hidden", "recording", "transcribing", "dim"
@@ -207,14 +207,22 @@ def make_overlay(level_fn=None):
             p.setCompositionMode(QPainter.CompositionMode_SourceOver)
             p.setOpacity(max(0.0, min(1.0, m.opacity)))
             p.setPen(Qt.NoPen)
-            p.setBrush(QColor(20, 20, 24, 225))
+            p.setBrush(QColor(31, 28, 25, 240))
             p.drawRoundedRect(QRectF(0.5, 0.5, PILL_W - 1, PILL_H - 1), PILL_H / 2, PILL_H / 2)
-            p.setPen(QColor(255, 255, 255, 28))
+            if m.state == RECORDING:
+                border = QColor(217, 119, 87, 87)
+                bars_color = QColor(217, 119, 87, 255)
+            elif m.state == TRANSCRIBING:
+                border = QColor(255, 255, 255, 41)
+                bars_color = QColor(255, 255, 255, 240)
+            else:
+                border = QColor(244, 239, 230, 31)
+                bars_color = QColor(244, 239, 230, 77)
+            p.setPen(border)
             p.setBrush(Qt.NoBrush)
             p.drawRoundedRect(QRectF(0.5, 0.5, PILL_W - 1, PILL_H - 1), PILL_H / 2, PILL_H / 2)
             p.setPen(Qt.NoPen)
-            alpha = 110 if m.state == DIM else 240
-            p.setBrush(QColor(255, 255, 255, alpha))
+            p.setBrush(bars_color)
             total = m.n * BAR_W + (m.n - 1) * BAR_GAP
             x = (PILL_W - total) / 2
             for h in m.heights:
